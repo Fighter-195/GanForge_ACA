@@ -1,0 +1,10 @@
+torch>=2.0
+torchvision>=0.15
+Pillow>=9.0
+numpy>=1.23
+matplotlib>=3.6
+torchmetrics>=1.0
+torch-fidelity>=0.3.0   # FID backend used by torchmetrics' FrechetInceptionDistance
+tqdm>=4.64
+imageio>=2.30
+gradio>=4.0

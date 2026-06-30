@@ -1,0 +1,28 @@
+# Datasets (large, downloadable) — not committed
+datasets/
+*.zip
+
+# Training artifacts
+runs/*/checkpoints/*.pt
+*.pt
+*.pth
+
+# Bulk inference dumps (the curated comparison grid lives in assets/)
+outputs/
+
+# Scratch logs & CSV backups from training runs
+*.log
+runs/**/loss_log.bak.csv
+runs/**/loss_log.dead*.csv
+
+# Accidental terminal capture
+Ganforge.txt
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.DS_Store
+
+# Keep sample images & curves that we DO want in the repo
+!assets/**
